@@ -1,87 +1,147 @@
 {
+  "Anemia": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0
+  },
+  "Anxiety": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 9.0
+  },
   "Appendicitis": {
-    "precision": 0.75,
+    "precision": 0.625,
     "recall": 1.0,
-    "f1-score": 0.8571428571428571,
-    "support": 3.0
+    "f1-score": 0.7692307692307693,
+    "support": 15.0
   },
   "Arthritis": {
-    "precision": 1.0,
+    "precision": 0.8181818181818182,
     "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 3.0
+    "f1-score": 0.9,
+    "support": 9.0
   },
   "Asthma": {
-    "precision": 1.0,
-    "recall": 0.6666666666666666,
-    "f1-score": 0.8,
-    "support": 3.0
+    "precision": 0.5555555555555556,
+    "recall": 0.8333333333333334,
+    "f1-score": 0.6666666666666666,
+    "support": 6.0
   },
   "COPD": {
-    "precision": 1.0,
+    "precision": 0.8461538461538461,
     "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 3.0
+    "f1-score": 0.9166666666666666,
+    "support": 11.0
+  },
+  "COVID-19": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0
   },
   "Common Cold": {
     "precision": 1.0,
-    "recall": 0.6666666666666666,
-    "f1-score": 0.8,
-    "support": 3.0
+    "recall": 0.8,
+    "f1-score": 0.8888888888888888,
+    "support": 5.0
   },
   "Dengue": {
-    "precision": 0.6,
+    "precision": 0.5,
     "recall": 1.0,
-    "f1-score": 0.75,
-    "support": 3.0
+    "f1-score": 0.6666666666666666,
+    "support": 11.0
+  },
+  "Depression": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 7.0
   },
   "Diabetes": {
-    "precision": 1.0,
+    "precision": 0.2222222222222222,
     "recall": 1.0,
-    "f1-score": 1.0,
-    "support": 3.0
+    "f1-score": 0.36363636363636365,
+    "support": 8.0
+  },
+  "Epilepsy": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 12.0
   },
   "Flu": {
-    "precision": 0.75,
+    "precision": 0.46153846153846156,
     "recall": 1.0,
-    "f1-score": 0.8571428571428571,
-    "support": 3.0
+    "f1-score": 0.631578947368421,
+    "support": 6.0
+  },
+  "Gastroenteritis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 8.0
   },
   "Heart Disease": {
-    "precision": 0.75,
+    "precision": 0.20689655172413793,
     "recall": 1.0,
-    "f1-score": 0.8571428571428571,
-    "support": 3.0
+    "f1-score": 0.34285714285714286,
+    "support": 6.0
+  },
+  "Hypertension": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 11.0
   },
   "Malaria": {
-    "precision": 1.0,
-    "recall": 0.6666666666666666,
-    "f1-score": 0.8,
-    "support": 3.0
+    "precision": 0.3333333333333333,
+    "recall": 0.5555555555555556,
+    "f1-score": 0.4166666666666667,
+    "support": 9.0
   },
   "Meningitis": {
-    "precision": 1.0,
-    "recall": 0.6666666666666666,
-    "f1-score": 0.8,
-    "support": 3.0
+    "precision": 0.17647058823529413,
+    "recall": 0.5,
+    "f1-score": 0.2608695652173913,
+    "support": 6.0
+  },
+  "Migraine": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 9.0
+  },
+  "Pneumonia": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 5.0
+  },
+  "Tuberculosis": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 11.0
   },
   "UTI": {
     "precision": 1.0,
-    "recall": 0.6666666666666666,
-    "f1-score": 0.8,
-    "support": 3.0
+    "recall": 0.5833333333333334,
+    "f1-score": 0.7368421052631579,
+    "support": 12.0
   },
-  "accuracy": 0.8611111111111112,
+  "accuracy": 0.45,
   "macro avg": {
-    "precision": 0.9041666666666667,
-    "recall": 0.8611111111111108,
-    "f1-score": 0.8601190476190478,
-    "support": 36.0
+    "precision": 0.3066069262247577,
+    "recall": 0.4669191919191919,
+    "f1-score": 0.34366229314221824,
+    "support": 200.0
   },
   "weighted avg": {
-    "precision": 0.9041666666666666,
-    "recall": 0.8611111111111112,
-    "f1-score": 0.8601190476190474,
-    "support": 36.0
+    "precision": 0.30863436695713575,
+    "recall": 0.45,
+    "f1-score": 0.34206301377239584,
+    "support": 200.0
   }
 }

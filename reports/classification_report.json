@@ -1,4 +1,16 @@
 {
+  "Anemia": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Anxiety": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
   "Appendicitis": {
     "precision": 0.5,
     "recall": 1.0,
@@ -12,12 +24,18 @@
     "support": 1.0
   },
   "Asthma": {
-    "precision": 0.0,
-    "recall": 0.0,
-    "f1-score": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
   "COPD": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "COVID-19": {
     "precision": 1.0,
     "recall": 1.0,
     "f1-score": 1.0,
@@ -30,9 +48,15 @@
     "support": 1.0
   },
   "Dengue": {
-    "precision": 0.3333333333333333,
+    "precision": 1.0,
     "recall": 1.0,
-    "f1-score": 0.5,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Depression": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
   "Diabetes": {
@@ -41,47 +65,83 @@
     "f1-score": 1.0,
     "support": 1.0
   },
-  "Flu": {
-    "precision": 0.5,
+  "Epilepsy": {
+    "precision": 1.0,
     "recall": 1.0,
-    "f1-score": 0.6666666666666666,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Flu": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Gastroenteritis": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
   "Heart Disease": {
-    "precision": 0.5,
+    "precision": 1.0,
     "recall": 1.0,
-    "f1-score": 0.6666666666666666,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Hypertension": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
   "Malaria": {
-    "precision": 0.0,
-    "recall": 0.0,
-    "f1-score": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
   "Meningitis": {
-    "precision": 0.0,
-    "recall": 0.0,
-    "f1-score": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Migraine": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Pneumonia": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 1.0
+  },
+  "Tuberculosis": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
   "UTI": {
-    "precision": 0.0,
-    "recall": 0.0,
-    "f1-score": 0.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
     "support": 1.0
   },
-  "accuracy": 0.5833333333333334,
+  "accuracy": 0.9545454545454546,
   "macro avg": {
-    "precision": 0.40277777777777773,
-    "recall": 0.5833333333333334,
-    "f1-score": 0.4583333333333333,
-    "support": 12.0
+    "precision": 0.9318181818181818,
+    "recall": 0.9545454545454546,
+    "f1-score": 0.9393939393939393,
+    "support": 22.0
   },
   "weighted avg": {
-    "precision": 0.40277777777777773,
-    "recall": 0.5833333333333334,
-    "f1-score": 0.4583333333333333,
-    "support": 12.0
+    "precision": 0.9318181818181818,
+    "recall": 0.9545454545454546,
+    "f1-score": 0.9393939393939393,
+    "support": 22.0
   }
 }
